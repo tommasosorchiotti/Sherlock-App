@@ -1,0 +1,23 @@
+name: Idea
+description: Suggest a feature or a change
+labels: [idea]
+body:
+  - type: textarea
+    id: situation
+    attributes:
+      label: The situation
+      description: When would you use it? A call, a class, a keynote, a coaching session?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What Sherlock could do
+    validations:
+      required: true
+  - type: checkboxes
+    id: roadmap
+    attributes:
+      label: Roadmap
+      options:
+        - label: I checked the Roadmap in the README and this is not already there

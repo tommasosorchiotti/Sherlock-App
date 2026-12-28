@@ -1,0 +1,14 @@
+# Build output
+build/
+.build/
+release/
+*.app
+
+# macOS
+.DS_Store
+
+# Swift Package Manager and Xcode
+.swiftpm/
+*.xcodeproj/
+xcuserdata/
+DerivedData/

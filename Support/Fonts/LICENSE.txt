@@ -1,0 +1,13 @@
+"Not Today, AI" typeface
+Copyright (c) 2026 Tommaso Sorchiotti. All rights reserved.
+
+The font files in this folder are included so that Sherlock can display its
+interface as designed. You may use and redistribute them unmodified, as part
+of Sherlock or of works derived from Sherlock.
+
+Any other use, including installing the font for general use, modifying it,
+or distributing it separately, requires the author's permission:
+https://www.sorchiotti.com
+
+These terms apply only to the font files. The Sherlock source code is released
+under the MIT License (see LICENSE in the repository root).

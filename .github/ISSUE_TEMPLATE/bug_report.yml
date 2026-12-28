@@ -1,0 +1,50 @@
+name: Bug report
+description: Something does not work as described in the README
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Never paste transcripts, session files, your profile or anything with real names in an issue.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you got instead.
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: e.g. macOS 15.2, Apple silicon
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Sherlock version or commit
+      placeholder: e.g. 1.0.0 or the first 7 characters of the commit
+  - type: dropdown
+    id: install
+    attributes:
+      label: How you installed it
+      options:
+        - Downloaded from Releases
+        - Built with build_app.sh
+  - type: input
+    id: claude
+    attributes:
+      label: Claude Code version
+      description: Output of `claude --version`
+  - type: textarea
+    id: health
+    attributes:
+      label: Health check
+      description: Run Health check from the menu bar icon and paste the lines that are not green.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: The last lines of ~/Library/Logs/Sherlock/sherlock.log. Remove anything personal first.
+      render: text
